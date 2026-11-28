@@ -78,3 +78,4 @@ go run ./001-unintended-variable-shadowing
 | 63  | Not being careful with goroutines and loop variables (obsoleto desde o Go 1.22) | [063-not-being-careful-with-goroutines-and-loop-variables](063-not-being-careful-with-goroutines-and-loop-variables) |
 | 64  | Expecting a deterministic behavior using select and channels | [064-expecting-a-deterministic-behavior-using-select-and-channels](064-expecting-a-deterministic-behavior-using-select-and-channels) |
 | 65  | Not using notification channels | [065-not-using-notification-channels](065-not-using-notification-channels) |
+| 66  | Not using nil channels | [066-not-using-nil-channels](066-not-using-nil-channels) |
