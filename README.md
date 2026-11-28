@@ -81,3 +81,4 @@ go run ./001-unintended-variable-shadowing
 | 66  | Not using nil channels | [066-not-using-nil-channels](066-not-using-nil-channels) |
 | 67  | Being puzzled about channel size | [067-being-puzzled-about-channel-size](067-being-puzzled-about-channel-size) |
 | 68  | Forgetting about possible side effects with string formatting | [068-forgetting-about-possible-side-effects-with-string-formatting](068-forgetting-about-possible-side-effects-with-string-formatting) |
+| 69  | Creating data races with append | [069-creating-data-races-with-append](069-creating-data-races-with-append) |
