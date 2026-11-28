@@ -79,3 +79,4 @@ go run ./001-unintended-variable-shadowing
 | 64  | Expecting a deterministic behavior using select and channels | [064-expecting-a-deterministic-behavior-using-select-and-channels](064-expecting-a-deterministic-behavior-using-select-and-channels) |
 | 65  | Not using notification channels | [065-not-using-notification-channels](065-not-using-notification-channels) |
 | 66  | Not using nil channels | [066-not-using-nil-channels](066-not-using-nil-channels) |
+| 67  | Being puzzled about channel size | [067-being-puzzled-about-channel-size](067-being-puzzled-about-channel-size) |
