@@ -86,3 +86,4 @@ go run ./001-unintended-variable-shadowing
 | 71  | Misusing sync.WaitGroup | [071-misusing-sync-waitgroup](071-misusing-sync-waitgroup) |
 | 72  | Forgetting about sync.Cond | [072-forgetting-about-sync-cond](072-forgetting-about-sync-cond) |
 | 73  | Not using errgroup | [073-not-using-errgroup](073-not-using-errgroup) |
+| 74  | Copying a sync type | [074-copying-a-sync-type](074-copying-a-sync-type) |
