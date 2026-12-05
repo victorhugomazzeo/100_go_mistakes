@@ -88,3 +88,4 @@ go run ./001-unintended-variable-shadowing
 | 73  | Not using errgroup | [073-not-using-errgroup](073-not-using-errgroup) |
 | 74  | Copying a sync type | [074-copying-a-sync-type](074-copying-a-sync-type) |
 | 75  | Providing a wrong time duration | [075-providing-a-wrong-time-duration](075-providing-a-wrong-time-duration) |
+| 76  | time.After and memory leaks (obsoleto desde o Go 1.23) | [076-time-after-and-memory-leaks](076-time-after-and-memory-leaks) |
