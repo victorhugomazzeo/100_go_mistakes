@@ -87,3 +87,4 @@ go run ./001-unintended-variable-shadowing
 | 72  | Forgetting about sync.Cond | [072-forgetting-about-sync-cond](072-forgetting-about-sync-cond) |
 | 73  | Not using errgroup | [073-not-using-errgroup](073-not-using-errgroup) |
 | 74  | Copying a sync type | [074-copying-a-sync-type](074-copying-a-sync-type) |
+| 75  | Providing a wrong time duration | [075-providing-a-wrong-time-duration](075-providing-a-wrong-time-duration) |
